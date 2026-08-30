@@ -1,0 +1,4 @@
+1;Ana Silva;Analista;4500.00
+2;Bruno Costa;Coordenador;7200.00
+3;Carla Souza;Assistente;3100.00
+4;Diego Lima;Gerente;9800.00
